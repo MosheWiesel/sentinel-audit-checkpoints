@@ -1,11 +1,11 @@
 {
   "source": "https://sentinel.tail58537d.ts.net",
   "series": "bc43713bb2e654d4",
-  "latest_sequence": 47,
-  "latest_issued_at": "2026-12-19T20:08:38.501080+00:00",
+  "latest_sequence": 48,
+  "latest_issued_at": "2026-12-20T20:12:48.310235+00:00",
   "latest_totals": {
-    "batches": 1809,
-    "entries": 68395
+    "batches": 1851,
+    "entries": 69667
   },
-  "replicated_at": "2026-12-19T21:14:00.179300+00:00"
+  "replicated_at": "2026-12-20T21:32:58.347902+00:00"
 }
